@@ -1,0 +1,234 @@
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.add-service-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.add-service-form h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #2d3748;
+}
+
+.service-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1rem;
+    align-items: start;
+    margin-bottom: 1rem;
+}
+
+.service-form .pricing-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 1rem;
+    align-items: center;
+}
+
+.service-form input,
+.service-form textarea {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.4rem;
+}
+
+.btn-add {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+    font-size: 1.1rem;
+}
+
+.btn-add:hover {
+    background: #5568d3;
+}
+
+.service-table {
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-collapse: collapse;
+}
+
+.service-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.service-table th {
+    padding: 1.2rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+.service-table td {
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 1.4rem;
+}
+
+.service-table td img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.btn-edit {
+    background: #48bb78;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.2rem;
+    margin: 0.2rem;
+    transition: all 0.3s;
+}
+
+.btn-edit:hover {
+    background: #38a169;
+}
+
+.btn-delete {
+    background: #e53e3e;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.2rem;
+    margin: 0.2rem;
+    transition: all 0.3s;
+}
+
+.btn-delete:hover {
+    background: #c53030;
+}
+
+.pricing-row td {
+    background: #f8fafc;
+    padding: 1.5rem !important;
+}
+
+.pricing-form {
+    width: 100%;
+}
+
+.pricing-inputs {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.pricing-inputs input {
+    flex: 1;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.3rem;
+}
+
+.service-inputs {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.service-inputs input,
+.service-inputs textarea {
+    flex: 1;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.3rem;
+}
+
+.image-inputs {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.image-inputs input {
+    flex: 1;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1.3rem;
+}
+
+.btn-save {
+    background: #48bb78;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-save:hover {
+    background: #38a169;
+}
+
+.btn-cancel {
+    background: #e53e3e;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-cancel:hover {
+    background: #c53030;
+}
+
+@media (max-width: 768px) {
+    .service-form .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-form .pricing-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-table {
+        font-size: 0.9rem;
+    }
+    
+    .service-table th,
+    .service-table td {
+        padding: 0.8rem;
+    }
+    
+    .pricing-inputs {
+        flex-direction: column;
+    }
+}
